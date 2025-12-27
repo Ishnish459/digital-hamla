@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIGITAL हमला</title>
+    <style>
+        /* Reset and body */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #D9E4FF, #E6DCFF, #DDE0FF);
+            color: #3F3D56;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        /* Headings */
+        h1 {
+            font-size: 60px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #5A5C9D;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.15);
+        }
+        h2 {
+            font-size: 28px;
+            margin-bottom: 40px;
+            color: #6B6FAE;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.15);
+        }
+
+        /* Paragraphs */
+        p {
+            font-size: 22px;
+            margin: 15px 0;
+        }
+
+        /* Highlight */
+        .highlight {
+            font-weight: bold;
+            color: #9B8EDC;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            margin: 20px 10px;
+            padding: 15px 30px;
+            font-size: 20px;
+            color: #6A6ECF;
+            background: #F3F4FF;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 2px 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .btn:hover {
+            background: #E6E8FF;
+            color: #3F3D56;
+            transform: scale(1.05);
+        }
+
+        /* Animated box for main content */
+        .animated-box {
+            margin: 40px auto;
+            padding: 20px;
+            border: 3px dashed #B9BFFF;
+            background: rgba(255,255,255,0.35);
+            width: 80%;
+            max-width: 600px;
+            border-radius: 15px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.04); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.9; }
+        }
+
+        /* Tips Section */
+        #tips {
+            display: none;
+            margin-top: 40px;
+            background: rgba(255,255,255,0.4);
+            padding: 25px;
+            border-radius: 15px;
+            color: #3F3D56;
+        }
+
+        #tips ul {
+            text-align: left;
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>DIGITAL हमला</h1>
+    <h2>Think you’re safe online? Think again!</h2>
+
+    <div class="animated-box">
+        <p>Watch live cyber attacks in action</p>
+        <p>Beat the games • Win cool prizes</p>
+        <p>Learn hacks to protect yourself</p>
+    </div>
+
+    <p class="highlight">Hosted by Grade 9 students</p>
+    <p><strong>Visit the Digital हमला stall today!!</strong></p>
+
+    <a href="#tips" class="btn">Learn Tips</a>
+
+    <!-- Cyber Safety Tips Section -->
+    <div id="tips">
+        <h2>Cyber Safety Tips</h2>
+        <ul>
+            <li>Use strong, unique passwords.</li>
+            <li>Don’t share personal info online.</li>
+            <li>Think before clicking suspicious links.</li>
+            <li>Keep your software up to date.</li>
+        </ul>
+    </div>
+
+    <script>
+        document.querySelector('.btn[href="#tips"]').addEventListener('click', function(event){
+            event.preventDefault();
+            document.getElementById('tips').style.display = 'block';
+            window.scrollTo({ top: document.getElementById('tips').offsetTop, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
